@@ -31,15 +31,16 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             this.lblDescription = new System.Windows.Forms.Label();
             this.imgCharacter = new System.Windows.Forms.PictureBox();
-            this.btn1 = new System.Windows.Forms.Button();
-            this.btn2 = new System.Windows.Forms.Button();
-            this.btn3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
+            this.btnCalc1 = new System.Windows.Forms.Button();
+            this.btnCalc2 = new System.Windows.Forms.Button();
+            this.btnCalc3 = new System.Windows.Forms.Button();
+            this.btnCalc4 = new System.Windows.Forms.Button();
             this.linkLabel1 = new System.Windows.Forms.LinkLabel();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
+            this.lblAns1 = new System.Windows.Forms.Label();
+            this.lblAns2 = new System.Windows.Forms.Label();
+            this.lblAns3 = new System.Windows.Forms.Label();
+            this.lblAns4 = new System.Windows.Forms.Label();
+            this.btnQuit = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.imgCharacter)).BeginInit();
             this.SuspendLayout();
             // 
@@ -64,41 +65,45 @@
             this.imgCharacter.TabIndex = 1;
             this.imgCharacter.TabStop = false;
             // 
-            // btn1
+            // btnCalc1
             // 
-            this.btn1.Location = new System.Drawing.Point(247, 98);
-            this.btn1.Name = "btn1";
-            this.btn1.Size = new System.Drawing.Size(75, 23);
-            this.btn1.TabIndex = 2;
-            this.btn1.Text = "π x 5.31";
-            this.btn1.UseVisualStyleBackColor = true;
+            this.btnCalc1.Location = new System.Drawing.Point(247, 98);
+            this.btnCalc1.Name = "btnCalc1";
+            this.btnCalc1.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc1.TabIndex = 2;
+            this.btnCalc1.Text = "8 x 8";
+            this.btnCalc1.UseVisualStyleBackColor = true;
+            this.btnCalc1.Click += new System.EventHandler(this.btnCalc1_Click);
             // 
-            // btn2
+            // btnCalc2
             // 
-            this.btn2.Location = new System.Drawing.Point(247, 178);
-            this.btn2.Name = "btn2";
-            this.btn2.Size = new System.Drawing.Size(75, 23);
-            this.btn2.TabIndex = 3;
-            this.btn2.Text = "8 x 8 / 2";
-            this.btn2.UseVisualStyleBackColor = true;
+            this.btnCalc2.Location = new System.Drawing.Point(247, 178);
+            this.btnCalc2.Name = "btnCalc2";
+            this.btnCalc2.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc2.TabIndex = 3;
+            this.btnCalc2.Text = "20 ÷ 5 ";
+            this.btnCalc2.UseVisualStyleBackColor = true;
+            this.btnCalc2.Click += new System.EventHandler(this.btnCalc2_Click);
             // 
-            // btn3
+            // btnCalc3
             // 
-            this.btn3.Location = new System.Drawing.Point(247, 255);
-            this.btn3.Name = "btn3";
-            this.btn3.Size = new System.Drawing.Size(75, 23);
-            this.btn3.TabIndex = 4;
-            this.btn3.Text = "button3";
-            this.btn3.UseVisualStyleBackColor = true;
+            this.btnCalc3.Location = new System.Drawing.Point(247, 255);
+            this.btnCalc3.Name = "btnCalc3";
+            this.btnCalc3.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc3.TabIndex = 4;
+            this.btnCalc3.Text = "12 + 7";
+            this.btnCalc3.UseVisualStyleBackColor = true;
+            this.btnCalc3.Click += new System.EventHandler(this.btnCalc3_Click);
             // 
-            // button4
+            // btnCalc4
             // 
-            this.button4.Location = new System.Drawing.Point(247, 341);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(75, 23);
-            this.button4.TabIndex = 5;
-            this.button4.Text = "button4";
-            this.button4.UseVisualStyleBackColor = true;
+            this.btnCalc4.Location = new System.Drawing.Point(247, 341);
+            this.btnCalc4.Name = "btnCalc4";
+            this.btnCalc4.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc4.TabIndex = 5;
+            this.btnCalc4.Text = "15 - 4";
+            this.btnCalc4.UseVisualStyleBackColor = true;
+            this.btnCalc4.Click += new System.EventHandler(this.btnCalc4_Click);
             // 
             // linkLabel1
             // 
@@ -108,56 +113,63 @@
             this.linkLabel1.Size = new System.Drawing.Size(0, 13);
             this.linkLabel1.TabIndex = 6;
             // 
-            // label1
+            // lblAns1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(372, 98);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(35, 13);
-            this.label1.TabIndex = 7;
-            this.label1.Text = "label1";
+            this.lblAns1.AutoSize = true;
+            this.lblAns1.Location = new System.Drawing.Point(372, 98);
+            this.lblAns1.Name = "lblAns1";
+            this.lblAns1.Size = new System.Drawing.Size(0, 13);
+            this.lblAns1.TabIndex = 7;
             // 
-            // label2
+            // lblAns2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(372, 183);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(35, 13);
-            this.label2.TabIndex = 8;
-            this.label2.Text = "label2";
+            this.lblAns2.AutoSize = true;
+            this.lblAns2.Location = new System.Drawing.Point(372, 183);
+            this.lblAns2.Name = "lblAns2";
+            this.lblAns2.Size = new System.Drawing.Size(0, 13);
+            this.lblAns2.TabIndex = 8;
             // 
-            // label3
+            // lblAns3
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(372, 265);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(35, 13);
-            this.label3.TabIndex = 9;
-            this.label3.Text = "label3";
+            this.lblAns3.AutoSize = true;
+            this.lblAns3.Location = new System.Drawing.Point(372, 265);
+            this.lblAns3.Name = "lblAns3";
+            this.lblAns3.Size = new System.Drawing.Size(0, 13);
+            this.lblAns3.TabIndex = 9;
             // 
-            // label4
+            // lblAns4
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(372, 341);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(35, 13);
-            this.label4.TabIndex = 10;
-            this.label4.Text = "label4";
+            this.lblAns4.AutoSize = true;
+            this.lblAns4.Location = new System.Drawing.Point(372, 341);
+            this.lblAns4.Name = "lblAns4";
+            this.lblAns4.Size = new System.Drawing.Size(0, 13);
+            this.lblAns4.TabIndex = 10;
+            // 
+            // btnQuit
+            // 
+            this.btnQuit.Location = new System.Drawing.Point(305, 398);
+            this.btnQuit.Name = "btnQuit";
+            this.btnQuit.Size = new System.Drawing.Size(75, 23);
+            this.btnQuit.TabIndex = 11;
+            this.btnQuit.Text = "Quit";
+            this.btnQuit.UseVisualStyleBackColor = true;
+            this.btnQuit.Click += new System.EventHandler(this.btnQuit_Click);
             // 
             // MainForm
             // 
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(844, 528);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.btnQuit);
+            this.Controls.Add(this.lblAns4);
+            this.Controls.Add(this.lblAns3);
+            this.Controls.Add(this.lblAns2);
+            this.Controls.Add(this.lblAns1);
             this.Controls.Add(this.linkLabel1);
-            this.Controls.Add(this.button4);
-            this.Controls.Add(this.btn3);
-            this.Controls.Add(this.btn2);
-            this.Controls.Add(this.btn1);
+            this.Controls.Add(this.btnCalc4);
+            this.Controls.Add(this.btnCalc3);
+            this.Controls.Add(this.btnCalc2);
+            this.Controls.Add(this.btnCalc1);
             this.Controls.Add(this.imgCharacter);
             this.Controls.Add(this.lblDescription);
             this.DoubleBuffered = true;
@@ -180,15 +192,16 @@
         private System.Windows.Forms.Label lblAnswer3;
         private System.Windows.Forms.Label lblDescription;
         private System.Windows.Forms.PictureBox imgCharacter;
-        private System.Windows.Forms.Button btn1;
-        private System.Windows.Forms.Button btn2;
-        private System.Windows.Forms.Button btn3;
-        private System.Windows.Forms.Button button4;
+        private System.Windows.Forms.Button btnCalc1;
+        private System.Windows.Forms.Button btnCalc2;
+        private System.Windows.Forms.Button btnCalc3;
+        private System.Windows.Forms.Button btnCalc4;
         private System.Windows.Forms.LinkLabel linkLabel1;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label lblAns1;
+        private System.Windows.Forms.Label lblAns2;
+        private System.Windows.Forms.Label lblAns3;
+        private System.Windows.Forms.Label lblAns4;
+        private System.Windows.Forms.Button btnQuit;
     }
 }
 
