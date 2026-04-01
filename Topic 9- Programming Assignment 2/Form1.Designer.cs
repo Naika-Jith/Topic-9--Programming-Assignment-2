@@ -67,41 +67,45 @@
             // 
             // btnCalc1
             // 
-            this.btnCalc1.Location = new System.Drawing.Point(247, 98);
+            this.btnCalc1.Font = new System.Drawing.Font("Myanmar Text", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCalc1.Location = new System.Drawing.Point(259, 113);
             this.btnCalc1.Name = "btnCalc1";
-            this.btnCalc1.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc1.Size = new System.Drawing.Size(37, 33);
             this.btnCalc1.TabIndex = 2;
-            this.btnCalc1.Text = "8 x 8";
+            this.btnCalc1.Text = " x";
             this.btnCalc1.UseVisualStyleBackColor = true;
             this.btnCalc1.Click += new System.EventHandler(this.btnCalc1_Click);
             // 
             // btnCalc2
             // 
-            this.btnCalc2.Location = new System.Drawing.Point(247, 178);
+            this.btnCalc2.Font = new System.Drawing.Font("Myanmar Text", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCalc2.Location = new System.Drawing.Point(261, 176);
             this.btnCalc2.Name = "btnCalc2";
-            this.btnCalc2.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc2.Size = new System.Drawing.Size(37, 31);
             this.btnCalc2.TabIndex = 3;
-            this.btnCalc2.Text = "20 ÷ 5 ";
+            this.btnCalc2.Text = "÷";
             this.btnCalc2.UseVisualStyleBackColor = true;
             this.btnCalc2.Click += new System.EventHandler(this.btnCalc2_Click);
             // 
             // btnCalc3
             // 
-            this.btnCalc3.Location = new System.Drawing.Point(247, 255);
+            this.btnCalc3.Font = new System.Drawing.Font("Myanmar Text", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCalc3.Location = new System.Drawing.Point(261, 241);
             this.btnCalc3.Name = "btnCalc3";
-            this.btnCalc3.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc3.Size = new System.Drawing.Size(37, 37);
             this.btnCalc3.TabIndex = 4;
-            this.btnCalc3.Text = "12 + 7";
+            this.btnCalc3.Text = "+";
             this.btnCalc3.UseVisualStyleBackColor = true;
             this.btnCalc3.Click += new System.EventHandler(this.btnCalc3_Click);
             // 
             // btnCalc4
             // 
-            this.btnCalc4.Location = new System.Drawing.Point(247, 341);
+            this.btnCalc4.Font = new System.Drawing.Font("Myanmar Text", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCalc4.Location = new System.Drawing.Point(261, 305);
             this.btnCalc4.Name = "btnCalc4";
-            this.btnCalc4.Size = new System.Drawing.Size(75, 23);
+            this.btnCalc4.Size = new System.Drawing.Size(39, 36);
             this.btnCalc4.TabIndex = 5;
-            this.btnCalc4.Text = "15 - 4";
+            this.btnCalc4.Text = " - ";
             this.btnCalc4.UseVisualStyleBackColor = true;
             this.btnCalc4.Click += new System.EventHandler(this.btnCalc4_Click);
             // 
